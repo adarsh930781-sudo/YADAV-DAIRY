@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yadav Dairy | Freshness for a Healthy Life</title>
+<style>
+:root{--green:#07552d;--deep:#064322;--light:#f1f8eb;--gold:#f4ca4e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#17251b;background:#fffdf7;line-height:1.55}
+header{background:linear-gradient(90deg,#064322,#08723b);color:#fff;padding:13px 4%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-family:Georgia,serif;font-size:clamp(23px,4vw,36px);font-weight:bold}
+.brand span{font-family:Arial,sans-serif;font-size:30px}
+.brand small{display:block;font:italic bold 13px Arial;letter-spacing:.4px}
+nav{display:flex;gap:clamp(10px,2.5vw,30px);flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:bold;font-size:15px}
+nav a:hover{color:#f4d45f}
+.hero{min-height:410px;display:flex;align-items:center;padding:45px 5%;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.88) 36%,rgba(255,255,255,.03) 70%),url('images/hero-farm.jpg') center right/cover no-repeat}
+.hero-copy{max-width:490px}
+.hero h1{font: bold clamp(36px,6vw,58px)/1.02 Georgia,serif;color:var(--green);margin-bottom:14px}
+.hero p{font:italic bold 19px Georgia,serif;margin-bottom:24px}
+.btn{display:inline-block;background:var(--green);color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:34px 3.5%}
+.heading{text-align:center;font:bold clamp(27px,4vw,36px) Georgia,serif;color:var(--green);margin-bottom:4px}
+.sub{text-align:center;margin-bottom:22px;color:#333}
+.about{display:grid;grid-template-columns: minmax(220px, 37%) 1fr;gap:24px;align-items:center;background:#fffdf7}
+.about img{width:100%;height:220px;object-fit:cover;border-radius:14px}
+.about h2{font:bold 29px Georgia,serif;color:var(--green);margin-bottom:8px}
+.about p{margin:7px 0}
+.products{background:var(--light)}
+.product-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.card{background:white;border-radius:13px;overflow:hidden;text-align:center;box-shadow:0 3px 10px #0002;padding-bottom:12px}
+.card img{width:100%;height:125px;object-fit:cover;display:block}
+.card h3{color:var(--green);font-size:17px;margin:8px 3px 2px}
+.card p{font-size:13px;padding:0 7px;line-height:1.35}
+.gallery-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.gallery-grid img{width:100%;height:130px;object-fit:cover;border-radius:10px}
+.contact{background:#eef7e5;border-radius:18px;margin:0 2.5% 22px;padding:24px 4%;display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;gap:20px}
+.contact h2{font:bold 30px Georgia,serif;color:var(--green)}
+.contact p{margin:4px 0;font-size:14px}
+.wa{display:inline-block;background:#0bb35c;color:white;text-decoration:none;padding:15px 20px;border-radius:35px;font-weight:bold;text-align:center}
+footer{background:#064322;color:#fff;text-align:center;padding:22px;font-size:14px}
+.floating{position:fixed;right:16px;bottom:16px;background:#10bd61;color:white;text-decoration:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:27px;box-shadow:0 3px 12px #0004}
+@media(max-width:800px){header{justify-content:center;text-align:center}.product-grid{grid-template-columns:repeat(3,1fr)}.gallery-grid{grid-template-columns:repeat(3,1fr)}.contact{grid-template-columns:1fr;text-align:center}.hero{min-height:360px;background-position:center}.about{grid-template-columns:1fr}.about img{height:210px}}
+@media(max-width:480px){nav{justify-content:center}nav a{font-size:13px}.hero{padding:38px 6%;background-position:58% center}.hero h1{font-size:38px}.product-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr)}.card img{height:135px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span>🐄</span><div>Yadav Dairy<small>Freshness for a Healthy Life</small></div></div>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <h1>Fresh &amp; Pure<br>Dairy Products</h1>
+    <p>Freshness, Quality and Goodness<br>for Every Home.</p>
+    <a class="btn" href="#products">Explore Products →</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <img src="images/about-cows.jpg" alt="Healthy dairy cows in a green pasture">
+  <div>
+    <h2>🍃 About Yadav Dairy</h2>
+    <p><strong>Freshness and quality you can trust</strong></p>
+    <p>Yadav Dairy is dedicated to providing fresh and quality dairy products to our customers. Our mission is to bring freshness, purity and happiness to every home.</p>
+    <p>✔ Pure &amp; Fresh Products<br>✔ Healthy &amp; Nutritious<br>✔ Customer Satisfaction</p>
+    <p><strong>Owner:</strong> Shivam Yadav<br><strong>Location:</strong> Mumbai, Maharashtra, India</p>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <h2 class="heading">Our Dairy Products</h2>
+  <p class="sub">Fresh dairy goodness for every home</p>
+  <div class="product-grid">
+    <article class="card"><img src="images/milk.jpg" alt="Fresh milk"><h3>Fresh Milk</h3><p>Pure and wholesome milk for your family.</p></article>
+    <article class="card"><img src="images/curd.jpg" alt="Fresh curd"><h3>Fresh Curd</h3><p>Delicious and creamy curd for everyday meals.</p></article>
+    <article class="card"><img src="images/paneer.jpg" alt="Paneer"><h3>Paneer</h3><p>Soft and fresh paneer for tasty recipes.</p></article>
+    <article class="card"><img src="images/ghee.jpg" alt="Pure ghee"><h3>Pure Ghee</h3><p>Rich aroma and traditional goodness.</p></article>
+    <article class="card"><img src="images/butter.jpg" alt="Butter"><h3>Butter</h3><p>Rich and creamy butter for your meals.</p></article>
+    <article class="card"><img src="images/buttermilk.jpg" alt="Buttermilk"><h3>Buttermilk</h3><p>A refreshing traditional dairy drink.</p></article>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="heading">Our Dairy Gallery</h2>
+  <p class="sub">A glimpse of our dairy freshness</p>
+  <div class="gallery-grid">
+    <img src="images/gallery-cows.jpg" alt="Dairy cows"><img src="images/gallery-milk.jpg" alt="Fresh milk">
+    <img src="images/gallery-curd.jpg" alt="Fresh curd"><img src="images/gallery-paneer.jpg" alt="Paneer">
+    <img src="images/gallery-ghee.jpg" alt="Ghee"><img src="images/gallery-farm.jpg" alt="Dairy farm">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div><h2>Contact Us</h2><p>We would love to hear from you!</p></div>
+  <div>
+    <p>👤 Owner: <strong>Shivam Yadav</strong></p>
+    <p>☎ Phone: <strong>8874932877</strong></p>
+    <p>✉ Email: <strong>yudvanshi623@gmail.com</strong></p>
+    <p>📍 Address: Mumbai, Maharashtra, India</p>
+  </div>
+  <a class="wa" href="https://wa.me/918874932877" target="_blank">Chat with us on WhatsApp</a>
+</section>
+</main>
+
+<footer>© 2026 Yadav Dairy. All Rights Reserved. &nbsp; | &nbsp; Freshness and Quality You Can Trust.</footer>
+<a class="floating" href="https://wa.me/918874932877" target="_blank" aria-label="WhatsApp">✆</a>
+</body>
+</html>
